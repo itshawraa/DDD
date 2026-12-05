@@ -6,20 +6,28 @@
     <title>Unity WebGL Player | Penguina 2</title>
     <link rel="shortcut icon" href="TemplateData/favicon.ico">
     <link rel="stylesheet" href="TemplateData/style.css">
-    <script>
-    const music = document.getElementById("backgroundMusic");
-    const button = document.getElementById("musicButton");
+<style>
+    html, body {
+        margin: 0;
+        padding: 0;
+        overflow: hidden;
+        background: #24105c;
+    }
 
-    button.addEventListener("click", function () {
-        if (music.paused) {
-            music.play();
-            button.textContent = "♫ Pause Music";
-        } else {
-            music.pause();
-            button.textContent = "♫ Play Music";
-        }
-    });
-</script>
+    #unity-footer {
+        display: none !important;
+    }
+
+    #unity-container {
+        margin: 0 auto !important;
+    }
+
+    #unity-canvas {
+        display: block;
+        width: 800px !important;
+        height: 500px !important;
+    }
+</style>
   </head>
   <body>
     <div id="unity-container" class="unity-desktop">
